@@ -10,7 +10,6 @@ I enjoy understanding how software works under the hood, building projects, and 
 
 - **[Model & Cost Memory](https://github.com/tannaya7/model-cost-memory)**: records each model run with its cost and an automatic pass/fail check, recommends the cheapest model that still does each job, and flags regressions after model upgrades. Python, React, PostgreSQL.
 - **[Weather-Aware Journal](https://github.com/tannaya7/Weather-Aware-Journal)** ([live demo](https://tannaya7.github.io/Weather-Aware-Journal/)): a journaling app that works offline, with accessible components. React, IndexedDB, service workers.
-- **[Mudra](https://github.com/tannaya7/mudra-isl)** ([live demo](https://tannaya7.github.io/mudra-isl/)): a visual, accessible guide to Indian Sign Language.
 
 ## Tech stack
 
